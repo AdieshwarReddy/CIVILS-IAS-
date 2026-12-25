@@ -171,4 +171,37 @@ Paper VI (Optional Paper I) — Core Theory & Foundations: Focuses on fundamenta
 Paper VII (Optional Paper II) — Applied & Indian Context: Focuses on how those concepts apply to India, contemporary issues, and specific case studies
 
 Essay 250 M
-GS 
+GS  1 :  250
+GS  2 :  250
+GS  3 :  250
+GS  4 :  250
+GS  5 :  250
+GS  6 :  250
+
+Optional Subjects:
+1)Agriculture
+2)Animal husbendary & verternary science
+3)Anthropology
+4)Botany
+5)Chemistry
+6)Civil Engineering
+7)commerce &Accountancy
+8)Economics
+9)electrical engineering
+10geography
+11)geology
+12)history
+13)law
+14)management
+15)maths
+16)mechanical engineering
+17)medical science
+18)phylosophy
+19)physics
+20)political science international relation
+21)psychology
+22)public admistration
+23)socialogy
+24)statistics
+25)zoology
+
